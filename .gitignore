@@ -1,0 +1,14 @@
+# dependencies
+node_modules/
+
+# test output
+coverage/
+
+# build output
+/dist/
+
+# logs
+*.log
+
+# macOS
+.DS_Store
